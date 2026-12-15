@@ -1,8 +1,8 @@
 {
-  "versao": "1.2.1",
-  "url": "https://raw.githubusercontent.com/KrulTepesk/bateria-tray/main/versoes/1.2.1/BateriaTray.exe",
-  "sha256": "8e7953c6da5955d90e8b01a3ce84e7fe1599b2d9c8b1add62029d978c94bc4f5",
-  "novidades": "Encontra versões novas mais rápido logo depois de publicadas",
-  "novidades_en": "Finds new versions faster right after they are published",
-  "novidades_es": "Encuentra las nuevas versiones más rápido justo después de publicarlas"
+  "versao": "1.3.0",
+  "url": "https://raw.githubusercontent.com/KrulTepesk/bateria-tray/main/versoes/1.3.0/BateriaTray.exe",
+  "sha256": "8f61e74721ba38a2946b821f314ab3a878d9c4dc2d93d1c46fe4b99eadedc97e",
+  "novidades": "Clique num aparelho para ver o gráfico de 24 h e 7 dias, renomear e trocar o ícone. Agora também tem instalador.",
+  "novidades_en": "Click a device to see its 24 h and 7-day chart, rename it and change its icon. There is also an installer now.",
+  "novidades_es": "Haz clic en un dispositivo para ver su gráfico de 24 h y 7 días, renombrarlo y cambiar su ícono. Ahora también hay instalador."
 }
