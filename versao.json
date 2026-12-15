@@ -1,8 +1,8 @@
 {
-  "versao": "1.1.0",
-  "url": "https://raw.githubusercontent.com/KrulTepesk/bateria-tray/main/versoes/1.1.0/BateriaTray.exe",
-  "sha256": "30bd1a1e5ac28f5864bf414836c7ad2b78678478993d4632301c154fcf4c4fd2",
-  "novidades": "Inglês e espanhol, e botão \"Meu aparelho não aparece\" para mandar um relatório",
-  "novidades_en": "Language option (English/Spanish) and a \"My device doesn't show up\" report button",
-  "novidades_es": "Idioma (inglés/español) y botón \"Mi dispositivo no aparece\" para enviar un informe"
+  "versao": "1.2.0",
+  "url": "https://raw.githubusercontent.com/KrulTepesk/bateria-tray/main/versoes/1.2.0/BateriaTray.exe",
+  "sha256": "43e2ec8474717348bf76ab54badf1cb874565cddd419ce6ffd61a4b7d2b8b1d6",
+  "novidades": "Limite de aviso por aparelho, aviso pelo tempo restante, saúde da bateria e atalho Ctrl+Alt+B",
+  "novidades_en": "Per-device low-battery limit, warning by time left, battery health and Ctrl+Alt+B shortcut",
+  "novidades_es": "Límite de aviso por dispositivo, aviso por tiempo restante, salud de la batería y atajo Ctrl+Alt+B"
 }
