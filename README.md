@@ -2,7 +2,7 @@
 
 Mostra a bateria dos seus aparelhos sem fio (mouse, headset, teclado, controle) perto do relógio do Windows.
 
-- Baixe o `BateriaTray.exe` na página de [Releases](../../releases/latest) e abra.
+- **[Baixar o BateriaTray.exe](https://github.com/KrulTepesk/bateria-tray/raw/main/BateriaTray.exe)** e abrir. Pode deixar numa pasta fixa (ex.: Documentos\BateriaTray).
 - O app procura versões novas sozinho e se atualiza com um clique.
 - Mostra o tempo restante de bateria e quanto falta para terminar de carregar.
 
