@@ -4,7 +4,7 @@
 
 Mostra a bateria dos seus aparelhos sem fio (mouse, headset, teclado, controle) perto do relógio do Windows.
 
-- **[Baixar o instalador](https://github.com/KrulTepesk/bateria-tray/raw/main/BateriaTray_Setup.exe)** (menu Iniciar e desinstalar pelo Windows, sem pedir administrador) ou a **[versão portátil](https://github.com/KrulTepesk/bateria-tray/raw/main/BateriaTray.exe)** (só o .exe; deixe numa pasta fixa).
+- **[Baixar o BateriaTray.exe](https://github.com/KrulTepesk/bateria-tray/raw/main/BateriaTray.exe)** e abrir. Deixe numa pasta fixa (ex.: Documentos\BateriaTray).
 - Clique num aparelho para ver o gráfico de 24 h / 7 dias, renomear e trocar o ícone.
 - Se o Windows mostrar "O Windows protegeu o computador": *Mais informações* > *Executar assim mesmo*.
 - Mostra o tempo restante de bateria e quanto falta para terminar de carregar.
@@ -19,7 +19,7 @@ Compatível com Bluetooth, Logitech (HID++), Razer, SteelSeries, HyperX, Corsair
 
 Shows the battery of your wireless devices (mouse, headset, keyboard, controller) next to the Windows clock.
 
-- **[Download the installer](https://github.com/KrulTepesk/bateria-tray/raw/main/BateriaTray_Setup.exe)** (Start menu entry and uninstall from Windows, no admin needed) or the **[portable version](https://github.com/KrulTepesk/bateria-tray/raw/main/BateriaTray.exe)** (just the .exe; keep it in a permanent folder).
+- **[Download BateriaTray.exe](https://github.com/KrulTepesk/bateria-tray/raw/main/BateriaTray.exe)** and open it. Keep it in a permanent folder (e.g. Documents\BateriaTray).
 - Click a device to see its 24 h / 7-day chart, rename it and change its icon.
 - If Windows shows "Windows protected your PC": *More info* > *Run anyway*.
 - Shows battery time left and time until fully charged.
@@ -31,7 +31,7 @@ Shows the battery of your wireless devices (mouse, headset, keyboard, controller
 
 Muestra la batería de tus dispositivos inalámbricos (mouse, auriculares, teclado, control) junto al reloj de Windows.
 
-- **[Descargar el instalador](https://github.com/KrulTepesk/bateria-tray/raw/main/BateriaTray_Setup.exe)** (menú Inicio y desinstalar desde Windows, sin administrador) o la **[versión portátil](https://github.com/KrulTepesk/bateria-tray/raw/main/BateriaTray.exe)** (solo el .exe; déjalo en una carpeta fija).
+- **[Descargar BateriaTray.exe](https://github.com/KrulTepesk/bateria-tray/raw/main/BateriaTray.exe)** y abrirlo. Déjalo en una carpeta fija (ej.: Documentos\BateriaTray).
 - Haz clic en un dispositivo para ver su gráfico de 24 h / 7 días, renombrarlo y cambiar su ícono.
 - Si Windows muestra "Windows protegió su PC": *Más información* > *Ejecutar de todas formas*.
 - Muestra el tiempo restante de batería y cuánto falta para la carga completa.
