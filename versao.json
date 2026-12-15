@@ -1,8 +1,8 @@
 {
-  "versao": "1.2.0",
-  "url": "https://raw.githubusercontent.com/KrulTepesk/bateria-tray/main/versoes/1.2.0/BateriaTray.exe",
-  "sha256": "43e2ec8474717348bf76ab54badf1cb874565cddd419ce6ffd61a4b7d2b8b1d6",
-  "novidades": "Limite de aviso por aparelho, aviso pelo tempo restante, saúde da bateria e atalho Ctrl+Alt+B",
-  "novidades_en": "Per-device low-battery limit, warning by time left, battery health and Ctrl+Alt+B shortcut",
-  "novidades_es": "Límite de aviso por dispositivo, aviso por tiempo restante, salud de la batería y atajo Ctrl+Alt+B"
+  "versao": "1.2.1",
+  "url": "https://raw.githubusercontent.com/KrulTepesk/bateria-tray/main/versoes/1.2.1/BateriaTray.exe",
+  "sha256": "8e7953c6da5955d90e8b01a3ce84e7fe1599b2d9c8b1add62029d978c94bc4f5",
+  "novidades": "Encontra versões novas mais rápido logo depois de publicadas",
+  "novidades_en": "Finds new versions faster right after they are published",
+  "novidades_es": "Encuentra las nuevas versiones más rápido justo después de publicarlas"
 }
