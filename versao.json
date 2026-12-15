@@ -1,6 +1,8 @@
 {
-  "versao": "1.0.0",
-  "url": "https://raw.githubusercontent.com/KrulTepesk/bateria-tray/main/versoes/1.0.0/BateriaTray.exe",
-  "sha256": "09fc3bfc3bb2e5ce3ae53ab99a57e994f187a89ae62e0f08e33a5c64191a8431",
-  "novidades": "Primeira versão: bateria dos aparelhos sem fio, tempo restante e de carga, atualização automática"
+  "versao": "1.1.0",
+  "url": "https://raw.githubusercontent.com/KrulTepesk/bateria-tray/main/versoes/1.1.0/BateriaTray.exe",
+  "sha256": "30bd1a1e5ac28f5864bf414836c7ad2b78678478993d4632301c154fcf4c4fd2",
+  "novidades": "Inglês e espanhol, e botão \"Meu aparelho não aparece\" para mandar um relatório",
+  "novidades_en": "Language option (English/Spanish) and a \"My device doesn't show up\" report button",
+  "novidades_es": "Idioma (inglés/español) y botón \"Mi dispositivo no aparece\" para enviar un informe"
 }
